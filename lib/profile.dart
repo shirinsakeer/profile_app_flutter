@@ -1,28 +1,29 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class Profilescreen extends StatelessWidget {
   const Profilescreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
+    return  Scaffold(
       backgroundColor: Colors.greenAccent,
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             CircleAvatar(
-             backgroundImage:  NetworkImage("https://upload.wikimedia.org/wikipedia/commons/7/78/Mrunal_Thakur_in_Andheri_1_%28cropped%29.jpg"),
+             backgroundImage:  NetworkImage("https://static.vecteezy.com/system/resources/thumbnails/046/654/173/small/a-smiling-young-indian-businesswoman-in-a-light-grey-suit-stands-with-her-arms-crossed-in-a-modern-office-building-photo.jpeg"),
               radius: 60,
               
             ),
           SizedBox(height: 20),
 
 
-            Text("Shirin", style: TextStyle(color: Colors.white, fontSize: 24,fontWeight: FontWeight.bold)),
+            Text("Shirin", style: GoogleFonts.italiana(color: Colors.white, fontSize: 24,fontWeight: FontWeight.bold)),
           
 
-            Text("Software Developer",style: TextStyle(color: Colors.white,fontSize: 20),),
+            Text("Software Developer",style: GoogleFonts.italiana(color: Colors.white,fontSize: 20),),
             Divider(color: Colors.white,thickness: 5,indent: 675,endIndent: 675,),
             SizedBox(
               height: 50,width: 210,
